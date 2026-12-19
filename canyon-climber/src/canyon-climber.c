@@ -14,8 +14,7 @@
  * foi copiado: telas, sprites e sons sao originais, feitos para
  * o hardware do MC-1000. Sequencia 01 do conjunto
  * "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes provados (Freeway/H.E.R.O./
  * Pitfall! MC-1000, testados no MAME4droid do Marcelo):
@@ -803,7 +802,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int hero_x, hero_y;
 int screen_no;                  /* 0 canion, 1 rio, 2 pico */
 int level_no;                   /* volta completa = nivel + 1 */

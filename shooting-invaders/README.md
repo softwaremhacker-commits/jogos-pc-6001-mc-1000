@@ -10,7 +10,7 @@ regras clássicas públicas do gênero: nenhuma ROM, código,
 desenho ou som do original foi copiado; sprites, sons e textos
 são originais, feitos para o hardware do MC-1000.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!): modo de jogo do MC-1000, IRQ própria de

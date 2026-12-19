@@ -11,7 +11,7 @@ código, arte ou labirinto do original foi copiado. O labirinto
 (16×21), os desenhos e os sons são próprios, recriando as regras
 clássicas do gênero.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!): modo de jogo do MC-1000, IRQ própria de

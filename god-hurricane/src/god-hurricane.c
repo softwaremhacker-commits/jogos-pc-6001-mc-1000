@@ -10,7 +10,7 @@
  * mapa ou som do original foi copiado; desenhos, regras, fases e
  * sons sao originais, feitos para o hardware do MC-1000.
  * Sequencia 11 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -807,7 +807,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int hurricane_x, hurricane_y;   /* centro e ponta do funil */
 unsigned int score;
 int energy;                     /* 0..100 */
@@ -1535,7 +1535,7 @@ static void draw_title(void)
     draw_text_c(40, "HURRICANE", COL_YELLOW, 2);
     rect_fast(0, 176, 128, 16, COL_BLUE);
     draw_text_c(178, "FOGO SUGA - FOGO ARREMESSA", COL_YELLOW, 1);
-    draw_text_c(185, "DR MARCELO COELHO SILVA", COL_GREEN, 1);
+    draw_text_c(185, "MARCELO COELHO SILVA", COL_GREEN, 1);
     if (hi_score > 0) {
         draw_text(36, 58, "RECORDE", COL_GREEN, 1);
         draw_num(64, 58, hi_score, 5, COL_YELLOW);

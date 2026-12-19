@@ -12,7 +12,7 @@
  * algoritmo proprio a cada fase), desenhos, regras e sons sao
  * originais, feitos para o hardware do MC-1000.
  * Sequencia 14 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -807,7 +807,7 @@ static void sfx_tick(int dt)
 }
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;         /* pixels (canto do sprite 8x8) */
 int player_dir;                 /* 0 dir 1 esq 2 baixo 3 cima */
 unsigned int score;
@@ -1053,7 +1053,7 @@ static void draw_scene(void)
             draw_tile(tx, ty);
     rect_fast(0, 178, 128, 14, COL_BLUE);
     draw_text_c(180, "FOGO EMPURRA O BESOURO", COL_YELLOW, 1);
-    draw_text_c(186, "DR MARCELO COELHO SILVA", COL_GREEN, 1);
+    draw_text_c(186, "MARCELO COELHO SILVA", COL_GREEN, 1);
     draw_hud(1);
     draw_hud(0);
 }

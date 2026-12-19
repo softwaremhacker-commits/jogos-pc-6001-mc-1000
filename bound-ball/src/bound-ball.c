@@ -11,7 +11,7 @@
  * tela cada), desenhos e sons sao originais, feitos para o
  * hardware do MC-1000. Sequencia 12 do conjunto "Jogos PC 6001 -
  * MC 1000", pedido de Marcelo Coelho Silva em 2026-12-18.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -675,7 +675,7 @@ static const struct pt_def level_exit[NLEVELS] = {
     {102,28}, {66,34}, {104,14}, {104,14}
 };
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 /* ball_x/ball_y/ball_vx/ball_vy em ponto fixo 1/8 de pixel */
 int ball_x, ball_y;
 int ball_vx, ball_vy;

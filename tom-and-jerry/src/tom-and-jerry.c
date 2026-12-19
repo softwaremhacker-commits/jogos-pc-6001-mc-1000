@@ -10,8 +10,7 @@
  * desenhos, sala, regras de apoio (queijo-isca, niveis, sofa,
  * mesa, estante) e sons sao originais, feitos para o MC-1000.
  * Sequencia 11 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva,
- * advogado OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor provado dos portes anteriores (Freeway/H.E.R.O./Pitfall!
  * MC-1000, testados no MAME4droid do Marcelo):
@@ -783,7 +782,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int tom_x, tom_y;
 unsigned int score;
 int mice_alive;

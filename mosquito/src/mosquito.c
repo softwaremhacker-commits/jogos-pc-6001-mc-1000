@@ -10,8 +10,7 @@
  * grafico, texto ou som do original foi copiado; sala, desenhos,
  * regras de apoio (cota por fase, picadas, bonus) e sons sao
  * originais, feitos para o hardware do MC-1000.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall MC-1000, provados no MAME4droid do Marcelo):
@@ -796,7 +795,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int game_state;                 /* 0 titulo 1 jogo 2 fim */
 int can_x, can_y;
 unsigned int score;

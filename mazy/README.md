@@ -11,7 +11,7 @@ ou som do original foi copiado nem baixado; labirintos
 originais. Sequência 14 do conjunto **Jogos PC 6001 - MC
 1000**, pedido de Marcelo Coelho Silva em 2026-12-18.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!, God Hurricane): modo de jogo do MC-1000,

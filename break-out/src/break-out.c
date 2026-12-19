@@ -10,8 +10,7 @@
  * com padroes diferentes. Nenhuma ROM foi baixada e nenhum
  * codigo, desenho ou som do original foi copiado.
  * Sequencia 06 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -588,7 +587,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int paddle_x;
 int ball_x, ball_y;             /* canto superior esquerdo, px */
 int ball_vx, ball_vy;           /* 1/8 de pixel por passo */

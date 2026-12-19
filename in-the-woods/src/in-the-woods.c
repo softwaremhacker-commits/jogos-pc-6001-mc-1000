@@ -9,8 +9,7 @@
  * floresta, sprites, regras de detalhe e sons sao originais,
  * feitos para o hardware do MC-1000.
  * Sequencia 07 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -791,7 +790,7 @@ static void sfx_tick(int dt)
 }
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int hero_x, hero_y;
 unsigned int score;
 int lives;

@@ -9,7 +9,7 @@
  * e regras de detalhe sao originais. Sequencia 10 do conjunto
  * "Jogos PC 6001 - MC 1000", pedido de Marcelo Coelho Silva em
  * 2026-12-18. Nao confundir com o Space Enemy avulso em Mode 4.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Identidade propria no conjunto (diferente dos Invaders): a
  * formacao nao marcha de lado descendo degrau a degrau nem ha
@@ -904,7 +904,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int ship_x, ship_y;
 unsigned int score;
 int lives;

@@ -9,7 +9,7 @@
  * ROM, codigo, arte ou som do original foi copiado; campo,
  * desenhos, fisica e sons sao originais, texto em ingles/ASCII.
  * Sequencia 05 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -714,7 +714,7 @@ static const int dir_sin[64] = {
     -245,-251,-255,-256,-255,-251,-245,-237,-226,-213,-198,-181,
     -162,-142,-121,-98,-74,-50,-25 };
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 int hole_no;                    /* 1..9 */
 int strokes;                    /* tacadas no buraco atual */
 int total_strokes;              /* tacadas na volta */
@@ -1073,7 +1073,7 @@ static void start_hole(void)
 
 static void shoot(int power)
 {
-    int v = 75 + power * 45;        /* 0.59 .. 3.75 px/quadro, x128;
+    int v = 75 + power * 45;        /* 0.59.. 3.75 px/quadro, x128;
                                  * alcance ~10..124 px no gramado */
     power_sel = power;
     lie_x = ball_x;
@@ -1324,8 +1324,8 @@ static void draw_title(void)
     draw_text_c(141, "THEN PRESS 0-9 POWER", COL_YELLOW, 1);
     draw_text_c(150, "RED WALL  BLUE WATER", COL_GREEN, 1);
     draw_text_c(159, "YELLOW SAND +1 WATER", COL_GREEN, 1);
-    draw_text_c(170, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(178, "OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(170, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(178, "", COL_YELLOW, 1);
     (void)x; (void)y;
 }
 
@@ -1387,7 +1387,7 @@ static void card_screen(void)
     } else {
         draw_text_c(154, "THE COURSE WINS TODAY", COL_YELLOW, 1);
     }
-    draw_text_c(168, "DR MARCELO COELHO SILVA", COL_GREEN, 1);
+    draw_text_c(168, "MARCELO COELHO SILVA", COL_GREEN, 1);
     draw_text_c(180, "M OR FIRE - TITLE", COL_GREEN, 1);
     mirror_score();
     for (;;) {

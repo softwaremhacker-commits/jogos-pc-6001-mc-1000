@@ -12,8 +12,7 @@
  * som do original foi copiado; desenhos, regras detalhadas e
  * sons sao originais, feitos para o hardware do MC-1000, e todo
  * o texto do jogo e em ingles/ASCII.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266. Sequencia 05 do conjunto "Jogos PC 6001 -
+ * Credito: Preparado por Marcelo Coelho Silva. Sequencia 05 do conjunto "Jogos PC 6001 -
  * MC 1000".
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
@@ -593,7 +592,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 unsigned int score;
 int day;
 int lives;
@@ -1328,8 +1327,8 @@ static void draw_title(void)
     draw_text_c(112, "O P STATION  Q A CUSTOMER", COL_YELLOW, 1);
     draw_text_c(120, "M OR FIRE: ADD INGREDIENT", COL_YELLOW, 1);
     draw_text_c(130, "SERVE BEFORE PATIENCE RUNS OUT", COL_GREEN, 1);
-    draw_text_c(142, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(150, "OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(142, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(150, "", COL_YELLOW, 1);
     if (hi_score > 0) {
         draw_text(38, 160, "BEST", COL_GREEN, 1);
         draw_num(58, 160, hi_score, 5, COL_YELLOW);

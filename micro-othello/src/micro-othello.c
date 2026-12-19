@@ -8,7 +8,7 @@
  * em C (z88dk, alvo +mc1000): nenhum codigo, grafico, som ou
  * texto do original foi copiado; tabuleiro, pecas, cursor, IA e
  * sons sao novos, feitos para o hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -588,7 +588,7 @@ static void frame_wait(void)
 }
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 unsigned char board[64];        /* 0 vazio, 1 voce, 2 CPU */
 int cursor_x, cursor_y;
 int player_count, cpu_count;
@@ -1261,7 +1261,7 @@ static void draw_title(void)
     draw_level_line();
     draw_text_c(148, "O P MUDA O NIVEL", COL_GREEN, 1);
     draw_text_c(172, "MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(182, "OAB-ES 28266", COL_GREEN, 1);
+    draw_text_c(182, "", COL_GREEN, 1);
 }
 
 static void title_screen(void)

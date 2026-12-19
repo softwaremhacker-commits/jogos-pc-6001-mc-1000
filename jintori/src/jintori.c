@@ -15,8 +15,7 @@
  * do original foi copiado: campo, cores e sons sao originais,
  * feitos para o hardware do MC-1000. Sequencia 04 do conjunto
  * "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes provados (Freeway/H.E.R.O./
  * Pitfall!/Canyon Climber MC-1000, testados no MAME4droid):
@@ -612,9 +611,9 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;         /* celula da cabeca do jogador */
 int player_dir;                 /* 0 dir, 1 baixo, 2 esq, 3 cima */
 int player_trail_len;
@@ -943,7 +942,7 @@ static void reset_field(int draw)
     if (target_pct > 60)
         target_pct = 60;
     {
-        int step_frames = 6 - level_no; /* fase1:5 ... fase3+:3 */
+        int step_frames = 6 - level_no; /* fase1:5... fase3+:3 */
         if (step_frames < 3)
             step_frames = 3;
         cpu_speed = 100 / step_frames;

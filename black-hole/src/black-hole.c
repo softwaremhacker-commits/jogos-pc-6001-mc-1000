@@ -11,8 +11,7 @@
  * copiado; desenhos, regras, sons e textos sao originais, feitos
  * para o hardware do MC-1000. Sequencia 08 do conjunto "Jogos
  * PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall!/Asteroid Express MC-1000, provados no MAME4droid):
@@ -783,7 +782,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int ship_x, ship_y;             /* canto sup. esq. da nave (px) */
 int ship_sx, ship_sy;           /* posicao 1/256 px, origem no centro
                                    do buraco (64,104): sx=(x-64)*256 */

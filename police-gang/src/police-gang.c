@@ -18,7 +18,7 @@
  * original foi copiado: quarteiroes, sprites e sons sao
  * originais, feitos para o hardware do MC-1000.
  * Sequencia 10 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor no padrao dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall!/Turpin MC-1000):
@@ -857,7 +857,7 @@ static const unsigned char gang_home[NGANG][2] = {
     {14,1},{1,20},{14,20},{1,1}
 };
 
-/* ---------------- estado exposto (smoke test le pelo .map) -- */
+/* ---------------- estado exposto (smoke test le pelo.map) -- */
 int player_x, player_y;         /* pixels da viatura */
 unsigned int score;
 int lives;
@@ -1645,8 +1645,8 @@ static void draw_title(void)
     draw_text_c(92, "PRENDA A GANGUE", COL_YELLOW, 1);
     draw_text_c(102, "ENCOSTE PARA PRENDER", COL_YELLOW, 1);
     draw_text_c(112, "NAO DEIXE ROUBAR 4 $", COL_RED, 1);
-    draw_text_c(128, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(138, "ADVOGADO OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(128, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(138, "", COL_YELLOW, 1);
 }
 
 static void title_screen(void)

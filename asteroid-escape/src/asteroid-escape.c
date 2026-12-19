@@ -8,8 +8,7 @@
  * desenhos, regras, sons e textos sao originais, feitos para o
  * hardware do MC-1000. Sequencia 12 do conjunto "Jogos PC 6001 -
  * MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Diferente do Asteroid Express (rolagem, combustivel, estacao):
  * aqui e uma ARENA fechada com inercia, no espirito de Asteroids:
@@ -791,7 +790,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int ship_x, ship_y;             /* centro da nave */
 int ship_angle;                 /* 0..15, 0 = bico para cima */
 int ship_vx, ship_vy;           /* 1/16 px por quadro */

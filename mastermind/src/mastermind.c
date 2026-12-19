@@ -12,8 +12,7 @@
  * desenho, sons e regras de detalhe sao originais, feitos para
  * o hardware do MC-1000. Sequencia 09 do conjunto
  * "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Niveis (escolhidos no titulo com O/P ou esquerda/direita do
  * joystick; vencer sobe de nivel ate o 3):
@@ -701,7 +700,7 @@ static void play_tone(int period, int vol, int frames)
     sound_timer = frames;
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int game_state;         /* 0 titulo 1 jogando 2 resultado */
 int level;              /* nivel do codigo atual (1..3) */
 int selected_level;     /* nivel escolhido no titulo */
@@ -1419,7 +1418,7 @@ static void draw_title(void)
         draw_text(38, 163, "RECORDE", COL_GREEN, 1);
         draw_num(70, 163, (unsigned int)hi_score, 4, COL_YELLOW);
     }
-    draw_text_c(173, "PREPARADO PELO DR.", COL_YELLOW, 1);
+    draw_text_c(173, "PREPARADO POR", COL_YELLOW, 1);
     draw_text_c(183, "MARCELO COELHO SILVA", COL_YELLOW, 1);
 }
 

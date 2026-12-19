@@ -8,7 +8,7 @@
  * desenho ou som do original foi copiado; regras, naves,
  * arena, fisica e sons sao novos, feitos para o MC-1000.
  * Sequencia 08 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * O jogo: voce pilota uma nave (gira, acelera, atira, levanta
  * escudo) contra naves inimigas em ondas crescentes, numa
@@ -601,7 +601,7 @@ static void sfx_tick(int dt)
             sfx_kind == 2 ? 8 : 10);
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;         /* pixels */
 int player_angle;               /* 0..15, 0=direita, horario */
 int energy;                     /* 0..100 do jogador */

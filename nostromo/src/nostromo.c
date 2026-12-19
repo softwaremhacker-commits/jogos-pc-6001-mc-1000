@@ -11,8 +11,7 @@
  * codigo, mapa ou arte do original foi copiado; mapas, desenhos
  * e sons sao originais, feitos para o hardware do MC-1000.
  * Sequencia 06 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -928,7 +927,7 @@ static const unsigned char item_spot[3][6][2] = {
     { {13,4}, {1,8}, {12,10}, {2,14}, {12,15}, {7,18} },
 };
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int hero_x, hero_y;             /* pixels, origem no mapa (y+16) */
 int alien_x, alien_y;
 int alien_visible;              /* desenhado neste quadro */
@@ -1597,7 +1596,7 @@ static void draw_title(void)
     draw_text_c(136, "O P Q A ANDA", COL_GREEN, 1);
     draw_text_c(144, "M PULSO DO SENSOR", COL_GREEN, 1);
     draw_text_c(154, "MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(162, "OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(162, "", COL_YELLOW, 1);
     if (hi_score > 0) {
         draw_text(36, 184, "RECORDE", COL_GREEN, 1);
         draw_num(68, 184, hi_score, 5, COL_YELLOW);

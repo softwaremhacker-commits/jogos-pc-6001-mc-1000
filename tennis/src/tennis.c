@@ -9,7 +9,7 @@
  * ROM, codigo, arte ou som do original foi copiado; quadra,
  * desenhos, fisica, IA e sons sao originais, texto em ingles.
  * Sequencia 14 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores do conjunto (provados
  * no MAME4droid do Marcelo): modo de jogo do MC-1000 (fita
@@ -591,7 +591,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 int game_state;
 int player_x, player_y;         /* pes do jogador, pixels */
 int cpu_x, cpu_y;
@@ -1427,8 +1427,8 @@ static void draw_title(void)
     draw_text_c(138, "SIDE AIMS THE CORNERS", COL_GREEN, 1);
     draw_text_c(147, "FIRST TO 3 GAMES", COL_YELLOW, 1);
     draw_text_c(156, "BEST OF 3 SETS", COL_GREEN, 1);
-    draw_text_c(166, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(174, "OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(166, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(174, "", COL_YELLOW, 1);
 }
 
 static void title_screen(void)

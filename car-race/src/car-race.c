@@ -8,8 +8,7 @@
  * ultrapassagem de rivais em voltas contra o tempo. Nenhuma
  * ROM foi baixada e nenhum codigo, grafico ou som original
  * foi copiado; carros, pista e sons sao originais.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266. Sequencia 09 do conjunto "Jogos PC 6001 -
+ * Credito: Preparado por Marcelo Coelho Silva. Sequencia 09 do conjunto "Jogos PC 6001 -
  * MC 1000", pedido de Marcelo em 2026-12-18.
  *
  * Diferente do Pro Racer (reta de 4 faixas): aqui a pista
@@ -569,7 +568,7 @@ static void sfx_tick(int dt)
 }
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x;
 int speed;                      /* 0..16 (HUD mostra x18 km/h) */
 int gear;                       /* marcha manual 1..4 */

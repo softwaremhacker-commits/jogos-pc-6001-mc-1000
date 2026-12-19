@@ -18,7 +18,7 @@
  * desenho ou som do original foi copiado: arena, IA e sons
  * sao originais, feitos para o hardware do MC-1000.
  * Sequencia 06 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor no padrao dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall!/Turpin MC-1000):
@@ -602,7 +602,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) -- */
+/* ---------------- estado exposto (smoke test le pelo.map) -- */
 int head_x[MAX_RACERS], head_y[MAX_RACERS];   /* celulas */
 int head_dir[MAX_RACERS];
 int head_alive[MAX_RACERS];                   /* 1 vivo, 0 fora */
@@ -1187,8 +1187,8 @@ static void draw_title(void)
     draw_text_c(110, "DEIXE SEU RASTRO", COL_GREEN, 1);
     draw_text_c(118, "NAO BATA EM NADA", COL_GREEN, 1);
     draw_text_c(128, "VENCA 5 RODADAS", COL_RED, 1);
-    draw_text_c(156, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(164, "ADVOGADO OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(156, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(164, "", COL_YELLOW, 1);
 }
 
 static void title_screen(void)

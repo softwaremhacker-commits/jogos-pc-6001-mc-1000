@@ -15,8 +15,7 @@
  * codigo, desenho ou som do original foi copiado: grade,
  * sprites e sons sao originais, para o hardware do MC-1000.
  * Sequencia 02 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway, H.E.R.O.,
  * Pitfall! MC-1000):
@@ -591,7 +590,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;         /* pixels */
 int player_dir;
 unsigned int score;

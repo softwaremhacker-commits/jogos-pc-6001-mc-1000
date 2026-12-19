@@ -12,8 +12,7 @@ do original foi copiado. Sala, desenhos, regras de apoio
 (queijo-isca, níveis, móveis) e sons foram criados do zero para
 o hardware do MC-1000.
 
-**Crédito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
-OAB-ES 28266.**
+**Crédito: Preparado por Marcelo Coelho Silva.**
 
 ## Vídeo: modo CG6 do MC6847
 

@@ -11,8 +11,7 @@
  * arte ou som do original foi copiado; desenho, tons e regras
  * de detalhe sao originais, feitos para o hardware do MC-1000.
  * Sequencia 06 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Video: MC6847 em CG6, 128x192, 4 cores, VRAM em 0x8000,
  * porta 0x80 = 0x98. Os 4 paineis usam as 4 cores do CSS
@@ -532,7 +531,7 @@ static void sound_off(void)
     ay_noise(16, 0);
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int game_state;         /* 0 titulo 1 mostrando 2 repetindo 3 fim */
 int round_no;           /* rodada atual = tamanho da sequencia */
 int seq_len;

@@ -9,8 +9,7 @@
  * ou som do original foi copiado; regras, desenhos e sons sao
  * novos, feitos para o hardware do MC-1000.
  * Sequencia 13 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -649,7 +648,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int chicken_x, chicken_y;
 unsigned int score;
 int lives;
@@ -773,7 +772,7 @@ static unsigned char bg_color_at(int x, int y)
     }
     if (y >= 176)
         return COL_GREEN;               /* patio de partida */
-    band = (y - 32) / 18;               /* 0 patio, 1 estrada, ... */
+    band = (y - 32) / 18;               /* 0 patio, 1 estrada,... */
     if (band & 1) {                     /* estrada azul */
         if (((y - 32) % 18) == 9 && (x & 15) < 8)
             return COL_YELLOW;          /* faixa tracejada */

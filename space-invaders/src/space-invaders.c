@@ -9,7 +9,7 @@
  * Nenhuma ROM, codigo, desenho ou som do original foi copiado:
  * sprites, sons e regras de detalhe sao novos, feitos para o
  * hardware do MC-1000.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Identidade propria dentro do conjunto (para nao confundir com
  * o Shooting Invaders, da Pony Canyon, outro clone do mesmo
@@ -928,7 +928,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 unsigned int score;
 unsigned int hi_score;
 int lives;

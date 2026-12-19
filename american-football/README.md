@@ -8,7 +8,7 @@ ou som do original foi copiado; regras simplificadas, desenhos e
 sons são novos, feitos para o hardware do MC-1000. Texto do jogo em
 inglês/ASCII.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!): modo de jogo do MC-1000, IRQ própria de 368 Hz

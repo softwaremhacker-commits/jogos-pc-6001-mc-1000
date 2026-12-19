@@ -6,7 +6,7 @@
  * Implementacao ORIGINAL, escrita do zero em C (z88dk, +mc1000):
  * nenhum codigo, grafico ou som do original foi copiado; regras
  * simplificadas recriadas p/ o hardware do MC-1000, texto em
- * ingles/ASCII. Credito: Dr. Marcelo Coelho Silva, OAB-ES 28266.
+ * ingles/ASCII. Credito: Marcelo Coelho Silva.
  *
  * Motor dos portes anteriores (provado no MAME4droid):
  *  - Modo de jogo: fita -subtype=gaming (TLOAD, origem 0x0100,
@@ -261,7 +261,7 @@ _rect_fast:
     pop ix
     jp span_small
 #endasm
-/* fonte 3x5 original: espaco, 0-9, A-Z, - ! : & + / . */
+/* fonte 3x5 original: espaco, 0-9, A-Z, - ! : & + /. */
 static const unsigned char font_rows[][5] = {
     {0,0,0,0,0},
     {7,5,5,5,7},
@@ -711,7 +711,7 @@ static void sfx_tick(int dt)
 }
 
 
-/* ---------------- estado exposto (smoke le pelo .map) ---------- */
+/* ---------------- estado exposto (smoke le pelo.map) ---------- */
 int score_you, score_cpu;
 int quarter, clock_sec;
 int down_no, to_go, ball_yard;   /* ball_yard: 0=gol YOU 100=gol CPU */

@@ -12,8 +12,7 @@
  * desenhos, regras detalhadas e sons sao originais, feitos para
  * o hardware do MC-1000. Sequencia 13 do conjunto
  * "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -599,7 +598,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado (smoke test le pelo .map) -------------- */
+/* ---------------- estado (smoke test le pelo.map) -------------- */
 #define GROUND_Y 158
 #define MUZZLE_X 64
 #define MUZZLE_Y 136

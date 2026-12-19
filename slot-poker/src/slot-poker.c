@@ -10,8 +10,7 @@
  * som original foi copiado; cartas, naipes, mesa e sons sao
  * originais, feitos para o hardware do MC-1000.
  * Sequencia 08 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva,
- * advogado OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor dos portes anteriores (Freeway/H.E.R.O./Pitfall!):
  *  - Modo de jogo: fita -subtype=gaming (TLOAD, origem

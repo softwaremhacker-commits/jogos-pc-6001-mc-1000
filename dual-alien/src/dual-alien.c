@@ -11,8 +11,7 @@
  * energia do labirinto passa de nivel. Nenhum codigo, grafico
  * ou som do original foi copiado; labirintos, desenhos e sons
  * sao originais, feitos para o hardware do MC-1000.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -391,7 +390,7 @@ static void draw_text(int x, int y, const char *s, unsigned char c,
     int r, col, idx, dx, dy;
     const struct glyph *g;
     for (; *s; s++) {
-        /* fonte em ordem: espaco, 0-9, A-Z, - ! : / . */
+        /* fonte em ordem: espaco, 0-9, A-Z, - ! : /. */
         if (*s >= '0' && *s <= '9') idx = *s - '0' + 1;
         else if (*s >= 'A' && *s <= 'Z') idx = *s - 'A' + 11;
         else if (*s == '-') idx = 37;
@@ -617,7 +616,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;
 int player_dir;
 unsigned int score;

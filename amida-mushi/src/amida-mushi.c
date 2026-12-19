@@ -17,7 +17,7 @@
  * sessao. Nenhum codigo, grafico ou som do original foi
  * copiado; desenhos e sons sao originais, feitos para o
  * hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid):

@@ -10,7 +10,7 @@
  * por regra, com semente), desenhos, regras e sons sao
  * originais, feitos para o hardware do MC-1000.
  * Sequencia 14 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall!/God Hurricane MC-1000, provados no MAME4droid):
@@ -380,7 +380,7 @@ static const unsigned char font_rows[59][5] = {
     {0,0,0,0,0}, /* + */
     {0,0,0,0,0}, /* , */
     {0,0,7,0,0}, /* - */
-    {0,0,0,0,0}, /* . */
+    {0,0,0,0,0}, /*. */
     {0,0,0,0,0}, /* ? */
     {7,5,5,5,7}, /* 0 */
     {2,6,2,2,7}, /* 1 */
@@ -847,7 +847,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;         /* canto do sprite 8x8 */
 unsigned int score;
 int lives;
@@ -1693,7 +1693,7 @@ static void draw_title(void)
     } else {
         draw_text_c(176, "MATE OS MONSTROS E SAIA", COL_YELLOW, 1);
     }
-    draw_text_c(184, "DR MARCELO COELHO SILVA", COL_GREEN, 1);
+    draw_text_c(184, "MARCELO COELHO SILVA", COL_GREEN, 1);
     draw_entities();
 }
 

@@ -11,8 +11,7 @@
  * baixada e nenhum codigo, desenho ou som do original foi copiado;
  * sprites, cenario e sons sao originais, feitos para o MC-1000.
  * Sequencia 03 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -805,7 +804,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;
 unsigned int score;
 int lives;
@@ -1512,7 +1511,7 @@ static void draw_title(void)
     draw_text_c(132, "O P Q A MOVE  M ATIRA", COL_GREEN, 1);
     draw_text_c(141, "ATACANTE 100  CARGA 200", COL_GREEN, 1);
     draw_text_c(152, "MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(160, "OAB-ES 28266", COL_GREEN, 1);
+    draw_text_c(160, "", COL_GREEN, 1);
     if (hi_score > 0) {
         draw_text(30, 170, "RECORDE", COL_GREEN, 1);
         draw_num(62, 170, hi_score, 5, COL_YELLOW);

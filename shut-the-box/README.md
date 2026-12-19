@@ -1,7 +1,7 @@
 # Shut the Box — MC-1000
 
 Sequência 09 do conjunto **Jogos PC 6001 - MC 1000**.
-Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+Preparado por Marcelo Coelho Silva.
 
 Recriação original, escrita do zero em C (z88dk, alvo `+mc1000`), das
 regras clássicas do jogo de dados Shut the Box (referência: AX-4,

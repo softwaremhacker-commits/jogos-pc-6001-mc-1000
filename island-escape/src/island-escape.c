@@ -10,7 +10,7 @@
  * inimigos pelo caminho. Nenhuma ROM, codigo, arte ou som do
  * original foi copiado ou consultado; desenhos, fases e sons
  * sao originais, feitos para o hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  * Sequencia 04 do conjunto "Jogos PC 6001 - MC 1000".
  *
  * Motor no padrao provado dos portes anteriores (Freeway,
@@ -605,7 +605,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int player_x, player_y;
 unsigned int score;
 int lives;

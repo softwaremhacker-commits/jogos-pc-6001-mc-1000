@@ -5,7 +5,7 @@ Jogos do **NEC PC-6001 original** recriados do zero para o
 na mecânica dos jogos originais — nenhum código ou gráfico dos
 cartuchos e fitas foi copiado.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Catálogo de candidatos: jogos do PC-6001 original com até 16 KB de
 RAM, sem dependência crucial do “entorno turbo” do VDP e com texto

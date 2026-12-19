@@ -17,7 +17,7 @@
  * original foi copiado: labirintos, sprites e sons sao
  * originais, feitos para o hardware do MC-1000.
  * Sequencia 01 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor no padrao dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000):
@@ -861,7 +861,7 @@ static const unsigned char beetle_home[NBEETLE][2] = {
     {14,1},{1,20},{14,20},{1,1}
 };
 
-/* ---------------- estado exposto (smoke test le pelo .map) -- */
+/* ---------------- estado exposto (smoke test le pelo.map) -- */
 int player_x, player_y;         /* pixels */
 unsigned int score;
 int lives;
@@ -1758,8 +1758,8 @@ static void draw_title(void)
     draw_text_c(90, "RESGATE OS FILHOTES", COL_GREEN, 1);
     draw_text_c(100, "LEVE A CASA NO CENTRO", COL_GREEN, 1);
     draw_text_c(110, "FOGO BOMBA - FUJA!", COL_RED, 1);
-    draw_text_c(126, "DR MARCELO COELHO SILVA", COL_YELLOW, 1);
-    draw_text_c(136, "ADVOGADO OAB-ES 28266", COL_YELLOW, 1);
+    draw_text_c(126, "MARCELO COELHO SILVA", COL_YELLOW, 1);
+    draw_text_c(136, "", COL_YELLOW, 1);
 }
 
 static void title_screen(void)

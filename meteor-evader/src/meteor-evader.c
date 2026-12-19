@@ -7,8 +7,7 @@
  * codigo, arte ou som do original foi copiado; desenhos, regras,
  * sons e textos sao originais, feitos para o hardware do
  * MC-1000. Sequencia 13 do conjunto "Jogos PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * A nave defende a base no rodape de uma chuva de meteoros que
  * caem em diagonal com rastro de fogo: desviar nos dois eixos e
@@ -789,7 +788,7 @@ static void sfx_tick(int dt)
 }
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int ship_x, ship_y;             /* canto superior esquerdo da nave */
 unsigned int score;
 int lives;

@@ -11,8 +11,7 @@
  * sem depender do Space Satan 1. Nenhuma ROM, codigo, arte ou som
  * do original foi copiado. Sequencia 11 do conjunto "Jogos
  * PC 6001 - MC 1000".
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -570,7 +569,7 @@ static void sfx_tick(int dt)
 
 
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 typedef unsigned char u8;
 typedef signed char s8;
 u8 ship_x, ship_y;

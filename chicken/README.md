@@ -8,7 +8,7 @@ arte ou som do original foi copiado; regras, desenhos e sons são
 novos, feitos para o hardware do MC-1000. Sequência 13 do
 conjunto **Jogos PC 6001 - MC 1000**.
 
-**Crédito: Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Crédito: Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!): modo de jogo do MC-1000, IRQ própria de

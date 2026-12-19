@@ -13,8 +13,7 @@
  * pontos para apostar (fim de jogo). Nenhuma ROM foi baixada e
  * nenhum codigo, grafico ou som original foi copiado; cartelas,
  * globo, bolas e sons sao originais.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266. Sequencia 04 do conjunto "Jogos PC 6001 -
+ * Credito: Preparado por Marcelo Coelho Silva. Sequencia 04 do conjunto "Jogos PC 6001 -
  * MC 1000", pedido de Marcelo em 2026-12-18.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
@@ -583,7 +582,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 int score;              /* pontos do jogador */
 int cpu_score;          /* pontos das cartelas do computador */
 int bet;                /* aposta da rodada */

@@ -10,7 +10,7 @@ original foi copiado — carros, pista e sons são originais.
 Sequência 09 do conjunto **Jogos PC 6001 - MC 1000**, pedido de
 Marcelo em 2026-12-18.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266**
+**Preparado por Marcelo Coelho Silva**
 
 Diferente do Pro Racer (reta de 4 faixas com troca de faixa):
 aqui a **pista curva**, o **volante é contínuo**, as **marchas

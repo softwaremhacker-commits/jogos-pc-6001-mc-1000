@@ -9,7 +9,7 @@
  * base inimiga no fim do trecho, vidas e voltas mais rapidas.
  * Nenhuma ROM, codigo, arte ou som original foi copiado;
  * desenhos, terreno e sons sao originais.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  * Sequencia 02 do conjunto "Jogos PC 6001 - MC 1000".
  *
  * Motor dos portes anteriores (Freeway/H.E.R.O./Pitfall):

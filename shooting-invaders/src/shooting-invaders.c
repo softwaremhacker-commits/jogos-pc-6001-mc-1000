@@ -11,7 +11,7 @@
  * bombas inimigas, nave-mae bonus, vidas, vida extra e ondas.
  * Nenhuma ROM, codigo, desenho ou som do original foi copiado;
  * sprites, sons e textos sao originais, feitos para o MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -791,7 +791,7 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 int cannon_x;
 unsigned int score;
 int lives;

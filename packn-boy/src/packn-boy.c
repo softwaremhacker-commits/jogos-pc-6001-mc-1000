@@ -11,7 +11,7 @@
  * PC-6001, 1982). Nenhuma ROM foi baixada e nenhum codigo, arte
  * ou labirinto do original foi copiado: labirinto (16x21),
  * desenhos e sons sao proprios, feitos para o MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -832,7 +832,7 @@ static void sfx_tick(int dt)
     ay_tone(period, 10);
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 int player_x, player_y;         /* px, canto do sprite 8x8 */
 int player_dir, player_want;
 unsigned int score;
@@ -874,12 +874,12 @@ static int rng(void)
    linha (bit = coluna) para caber nos 16 KB:
    ################   #......##......#   #.####.##.####.#
    #o####.##.####o#   #..............#   #.####.##.####.#
-   #....#....#....#   ####.#....#.####      ..#DD#..
-   ####.##DD##.####      .#HHHH#.        ####.######.####
+   #....#....#....#   ####.#....#.####..#DD#..
+   ####.##DD##.####.#HHHH#.        ####.######.####
    ####.#.##.#.####   #......##......#   #.####.##.####.#
    #o..#......#..o#   ##.#.#.##.#.#.##   #....#....#....#
    #.############.#   #......P.......#   ################
-   (# parede, . pastilha, o poder, D porta, H casa, P largada) */
+   (# parede,. pastilha, o poder, D porta, H casa, P largada) */
 static const unsigned int wall_mask[ROWS] = { 0xFFFF,0x8181,0xBDBD,0xBDBD,0x8001,0xBDBD,0x8421,0xF42F,0x0240,0xF66F,0x0420,0xF7EF,0xF5AF,0x8181,0xBDBD,0x8811,0xD5AB,0x8421,0xBFFD,0x8001,0xFFFF };
 static unsigned int dots_bits[ROWS];
 static unsigned char power_eaten;   /* 1 bit por pastilha de poder */

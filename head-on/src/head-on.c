@@ -10,7 +10,7 @@
  * ou som do original foi copiado; desenhos, tabelas trigonometricas
  * e sons sao originais, feitos para o hardware do MC-1000.
  * Sequencia 10 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall! MC-1000, provados no MAME4droid do Marcelo):
@@ -668,7 +668,7 @@ static void sfx_tick(int dt, int engine_period)
         ay_tone(0, 0, 0);
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 unsigned int score;
 int lives;
 int phase;

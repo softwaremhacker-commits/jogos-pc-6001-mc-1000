@@ -9,7 +9,7 @@
  * baixado: labirintos sao gerados por algoritmo proprio a cada
  * fase, e desenhos, regras e sons sao originais.
  * Sequencia 14 do conjunto "Jogos PC 6001 - MC 1000".
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Motor reaproveitado dos portes anteriores (Freeway/H.E.R.O./
  * Pitfall!/Head-On MC-1000):
@@ -634,7 +634,7 @@ static void sfx_tick(int dt, int engine_period)
         ay_tone(0, 0, 0);
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) ------- */
+/* ---------------- estado exposto (smoke test le pelo.map) ------- */
 unsigned int score;
 int lives;
 int phase;
