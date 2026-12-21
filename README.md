@@ -7,13 +7,27 @@ cartuchos e fitas foi copiado.
 
 **Preparado por Marcelo Coelho Silva.**
 
-Catálogo de candidatos: jogos do PC-6001 original com até 16 KB de
-RAM, sem dependência crucial do “entorno turbo” do VDP e com texto
-em inglês/ASCII ou kana traduzível — **57 no núcleo**, convertidos
-em sequências de 4 na ordem de prioridade.
+Este repositório reúne **todos os jogos PC-6001 convertidos**, em
+duas partes conforme a memória que cada título exige:
 
-**Placar: 57 de 57 convertidos** (sequências 01 a 14, núcleo
-completo do catálogo).
+- **Parte 16 KB** — 57 jogos que rodam no MC-1000 de fábrica, sem
+  expansão (sequências 01 a 14).
+- **Parte PL48** — 28 títulos em 29 pastas que necessitam **mais de
+  16 KB de RAM** e exigem a expansão **PL48** com a **ROM B**
+  (48 KB); não rodam no MC-1000 de fábrica (sequências 01 a 07 da
+  parte PL48). O Lode Runner está em duas versões, CG6 colorida e
+  RG6/HGR de grade larga, por decisão de Marcelo.
+
+**Placar: 85 títulos convertidos em 86 pastas** — núcleo completo
+dos dois catálogos ([CATALOGO-PC6001.md](CATALOGO-PC6001.md) e
+[CATALOGO-PC6001-PL48.md](CATALOGO-PC6001-PL48.md)).
+
+Critério comum: jogos do PC-6001 original (mkII/SR fora), sem
+dependência crucial do “entorno turbo” do VDP e com texto em
+inglês/ASCII ou kana traduzível. Portopia e AX-5 seguem fora pelo
+artefato crucial.
+
+# Parte 16 KB — MC-1000 de fábrica
 
 ## Sequência 01
 
@@ -142,10 +156,77 @@ completo do catálogo).
 | `tumble-bugs/` | Tumble Bugs — labirinto, sementes e o rastro | CG6 | v1 |
 | `mazy/` | Mazy — faca, monstros e a saída trancada (homebrew) | CG6 | v1 |
 
+# Parte PL48 — exige ROM B + expansão PL48 (48 KB)
+
+## Sequência 01
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `door-door/` | Door Door — prender alienígenas atrás de portas de correr, 40 fases | CG6 |
+| `lode-runner/` | Lode Runner — ouro, guardas e buracos cavados, 16 fases | CG6 |
+| `lode-runner-rg6/` | Lode Runner RG6 — variante de grade larga 32×14, 16 fases próprias | RG6/HGR |
+| `tiny-xevious/` | Tiny Xevious — tiro aéreo e bomba em alvo terrestre, nave-mãe | CG6 |
+| `eggy/` | Eggy — defender o planeta, combustível como vida, mundo em loop | CG6 |
+
+## Sequência 02
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `galaxy-mission/` | Galaxy Mission — arena com fortaleza, escudo e construtores | CG6 |
+| `powered-knight/` | Powered Knight — cavaleiro, chave e gemas em 4 salas | CG6 |
+| `take-over/` | Take Over — tomar a fortaleza e o Dark Star Diamond | CG6 |
+| `runner/` | Runner — corredor perpétuo, raio de curva e drones | CG6 |
+
+## Sequência 03
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `slender-island/` | Slender Island — defender a ilha com inércia forte | CG6 |
+| `3d-asteroid-fire/` | 3D Asteroid Fire — tiro em primeira pessoa da cabine | CG6 |
+| `space-enemy-pl48/` | Space Enemy (avulso) — formação, mergulhos, nave-mãe e power-ups | CG6 |
+| `boxing/` | Boxing — escada de 5 adversários, rounds, knockdown e TKO | CG6 |
+
+## Sequência 04
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `backgammon/` | Backgammon — gamão completo contra a CPU, cubo de dobra | CG6 |
+| `break-through/` | Break Through — muralhas de blocos, cápsulas e multibola | CG6 |
+| `space-mouse/` | Space Mouse — subir a torre fugindo dos ratos espaciais | CG6 |
+| `super-ball/` | Super Ball — raquete, estrelas-alvo e medidor SUPER, 36 fases | CG6 |
+
+## Sequência 05
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `3d-flight-simulator/` | 3D Flight Simulator — 4 missões, portões e pouso pontuado | CG6 |
+| `moon-raiders/` | Moon Raiders — defender os cristais da colônia lunar | CG6 |
+| `neuras/` | Neuras — labirinto com jogo da memória de cartas | CG6 |
+| `ruptus/` | Ruptus — voo livre contra bases gigantes, radar e ALERTA | CG6 |
+
+## Sequência 06
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `battlot/` | Battlot — tanques: derrubar a base inimiga e proteger a sua | CG6 |
+| `cavit/` | Cavit — cavar túneis, baús enterrados e pedras nos inimigos | CG6 |
+| `impetus/` | Impetus — tiro vertical com duas armas e fortalezas | CG6 |
+| `bootskell/` | Bootskell — labirinto de blocos de gelo e fantasmas | CG6 (CSS=1) |
+
+## Sequência 07
+
+| Pasta | Jogo | Vídeo |
+|---|---|---|
+| `aerial/` | Aerial — biplano de tiro lateral e dirigíveis-chefe | CG6 |
+| `lift/` | Lift — bandeiras em pares e elevadores que só sobem | CG6 |
+| `ascend/` | Ascend — subir a torre, fantasmas e bolas de fogo | CG6 |
+| `pyramid/` | Pyramid — 12 câmaras, tesouros, múmias e areia cavável | CG6 |
+
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README
 com regras reproduzidas, controles, como carregar e limites
 declarados. As fitas prontas (WAV/CAS) e as imagens de tela ficam
-nos anexos da Release deste repositório.
+nos anexos das Releases deste repositório: a v1.0 traz os 57 jogos
+da parte 16 KB e a v2.0, os pacotes da parte PL48.
 
 ## Como os jogos são feitos
 
@@ -158,7 +239,8 @@ nos anexos da Release deste repositório.
   apagar a tela, temporização compensada pelo tempo real.
 - Teclado e joystick lidos direto da matriz pelo AY-3-8910; o modo
   de entrada é escolhido por quem começa a partida.
-- Tudo cabe na máquina base de 16 KB, sem expansão.
+- Parte 16 KB: tudo cabe na máquina base, sem expansão. Parte PL48:
+  PL48 conectada, ROM B, 48 KB.
 
 ## Como carregar (resumo)
 
@@ -166,5 +248,15 @@ Copie o WAV do jogo para a pasta `roms` do MAME4droid, ao lado do
 `mc1000.zip`, inicie o MC-1000 vazio até o prompt `OK`, monte a
 fita em File Manager → Cassette, rebobine, digite `TLOAD` e aperte
 Play em Tape Control. A tela fica parada depois do `TLOAD`
-enquanto a máquina escuta a fita — isso é o esperado. Detalhes e a
-rota reserva `LOAD`/`RUN` estão no README de cada jogo.
+enquanto a máquina escuta a fita — isso é o esperado. Jogos da
+parte PL48 pedem a expansão conectada (ROM B, 48 KB). Detalhes e a
+rota reserva `LOAD`/`RUN` estão no README de cada jogo. WAVs
+gerados com `--fast` (emulador); para hardware real, gerar sem o
+flag pelo `build.sh` de cada jogo.
+
+## Ressalvas
+
+Descrições públicas de vários títulos da parte PL48 são escassas;
+onde isso acontece, as regras concretas são recriação original
+declarada no README de cada jogo. Carga de fita, cores exatas,
+ritmo e teclado/joystick no aparelho são o teste no hardware.
